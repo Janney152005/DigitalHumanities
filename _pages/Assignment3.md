@@ -15,7 +15,7 @@ Our image corpus exploration revealed several limitations in how AI models inter
 <figure>
   <img
     src="{{ '/assets/images/image-1.png' | relative_url }}"
-    alt="image 1"
+    alt="image-1"
     style="max-width: 100%; height: auto;">
 
   <figcaption>image 1</figcaption>
@@ -30,7 +30,7 @@ The results from Orange's confusion matrix showed that geographical classificati
 <figure>
   <img
     src="{{ '/assets/images/image-2.png' | relative_url }}"
-    alt="image 1"
+    alt="image-2"
     style="max-width: 100%; height: auto;">
 
   <figcaption>image 2</figcaption>
@@ -39,7 +39,7 @@ The results from Orange's confusion matrix showed that geographical classificati
 <figure>
   <img
     src="{{ '/assets/images/image-3.png' | relative_url }}"
-    alt="image 1"
+    alt="image-3"
     style="max-width: 100%; height: auto;">
 
   <figcaption>image 3</figcaption>
