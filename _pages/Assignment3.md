@@ -6,8 +6,8 @@ author_profile: true
 ---
 
                         Group Work: Deema Al Zoubi & Jane Muendo
- 
-  # Visual AI & Culture 
+                        
+# Visual AI & Culture 
 
 ## Introduction to our corpus
 Our image corpus exploration revealed several limitations in how AI models interpret food images, particularly when asked to identify cultural and geographical origins. We began with a trial of 25 images, representing five images from each continent. One result that stood out was that the model correctly identified zero out of five images from both Africa and Asia. Although this was too small a sample to draw definitive conclusions, it made us question whether broad geographical categories were suitable for the experiment. We therefore expanded our original classification system into ten more specific geographical regions for the final corpus.
