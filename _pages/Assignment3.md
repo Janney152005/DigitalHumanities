@@ -6,6 +6,7 @@ author_profile: true
 ---
 
                         Group Work: Deema Al Zoubi & Jane Muendo
+ 
   # Visual AI & Culture 
 
 ## Introduction to our corpus
@@ -20,7 +21,7 @@ Our image corpus exploration revealed several limitations in how AI models inter
   <figcaption>image 1</figcaption>
 </figure>
 
-Image 1: confusion matrix of the trial 25 images (delete)
+Image 1: confusion matrix of the trial 25 images
 
 For Version 2, we used 150 images, with 15 images assigned to each of the ten regions. We deliberately included both internationally recognizable dishes and more specific foods that we were less familiar with. During the collection process, we manually chose every image of each category using the food name as the search name. We discovered dishes we had never encountered before and noticed that some foods from geographically distant regions looked remarkably similar. This made us consider how difficult it might be for a model to distinguish cultural origins using an image alone.
 How well did the algorithms predict our categories?
