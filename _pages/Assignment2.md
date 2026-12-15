@@ -7,7 +7,7 @@ author_profile: true
 
                            GROUP MEMBERS: Jane & Deema
 
-# Mapping Houses in Oman from Lorimer’s Gazetteer
+# _Mapping Houses in Oman from Lorimer’s Gazetteer_
 
 ## 1. Choosing the topic
 
