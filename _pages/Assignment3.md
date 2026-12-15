@@ -24,6 +24,9 @@ _Image 1: confusion matrix of the trial 25 images_
 </figure>
 
 For Version 2, we used 150 images, with 15 images assigned to each of the ten regions. We deliberately included both internationally recognizable dishes and more specific foods that we were less familiar with. During the collection process, we manually chose every image of each category using the food name as the search name. We discovered dishes we had never encountered before and noticed that some foods from geographically distant regions looked remarkably similar. This made us consider how difficult it might be for a model to distinguish cultural origins using an image alone.
+
+[View all images on Google Drive](https://drive.google.com/drive/folders/1PbXu3FHr3NDWEGo4enxB1Nr3WhkMvD5D?usp=sharing)
+
 How well did the algorithms predict our categories?
 The results from Orange's confusion matrix showed that geographical classification remained challenging, even after we expanded the number of categories. Out of 150 images, only 24 were correctly classified, giving an overall accuracy of 16%. Since each of our ten categories contained 15 images, the results also allowed us to compare performance across equally sized groups.
 
