@@ -12,7 +12,7 @@ author_profile: true
 ## Introduction to our corpus
 Our image corpus exploration revealed several limitations in how AI models interpret food images, particularly when asked to identify cultural and geographical origins. We began with a trial of 25 images, representing five images from each continent. One result that stood out was that the model correctly identified zero out of five images from both Africa and Asia. Although this was too small a sample to draw definitive conclusions, it made us question whether broad geographical categories were suitable for the experiment. We therefore expanded our original classification system into ten more specific geographical regions for the final corpus.
 
-Image 1: confusion matrix of the trial 25 images
+_Image 1: confusion matrix of the trial 25 images_
 
 <figure>
   <img
