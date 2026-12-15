@@ -15,7 +15,7 @@ Our image corpus exploration revealed several limitations in how AI models inter
 <figure>
   <img
     src="{{ '/assets/images/image-1.png' | relative_url }}"
-    alt="image 1"
+    alt="image-1"
     style="max-width: 100%; height: auto;">
 
   <figcaption>image 1</figcaption>
